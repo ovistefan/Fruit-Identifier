@@ -29,6 +29,7 @@ Place `current_model.pth` and `class_names.json` into `GUI` before running the a
 ### Running the App
 ```bash
 cd gui
+set "MONGODB_URI=mongodb+srv://user:password@cluster0.xxxxx.mongodb.net/"
 python backend.py
 ```
 
